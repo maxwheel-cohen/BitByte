@@ -1,5 +1,4 @@
 #include "../../include/variables/cpu/immediates.h"
-#include "../../include/"
 
 void set_immediate_size_array(void) {
 	immediate_sizes[0] = s_imm4;

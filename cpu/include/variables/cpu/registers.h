@@ -55,5 +55,6 @@ extern unsigned char mw_registers[REGISTERS_PER_TYPE][MAX_WIDTH_REGISTER_SIZE];
 
 extern unsigned char register_bank[REGISTER_BANK_SIZE];
 extern unsigned int register_type_address[REGISTER_BANK_SIZE];
+extern unsigned int register_sizes[REGISTER_TYPES];
 
 #endif

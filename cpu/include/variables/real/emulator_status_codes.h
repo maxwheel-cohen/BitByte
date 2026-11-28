@@ -8,4 +8,6 @@ enum {
 	CPU_HALT
 };
 
+unsigned char cpu_status;
+
 #endif

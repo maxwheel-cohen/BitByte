@@ -6,3 +6,4 @@ unsigned char register_bank[REGISTER_BANK_SIZE];
 unsigned int register_type_address[REGISTER_BANK_SIZE];
 unsigned int immediate_sizes[TOTAL_IMMEDIATE_TYPES];
 unsigned char emulator_systems_status[TOTAL_EMULATOR_SYSTEM_STATUS];
+unsigned char cpu_status;
