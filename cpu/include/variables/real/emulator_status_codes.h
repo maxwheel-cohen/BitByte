@@ -1,0 +1,11 @@
+#ifndef BIT_BYTE_CPU_STATUS_CODES
+#define BIT_BYTE_CPU_STATUS_CODES
+
+enum {
+	CPU_OK,
+	CPU_SEGFAULT,
+	CPU_RESET,
+	CPU_HALT
+};
+
+#endif
