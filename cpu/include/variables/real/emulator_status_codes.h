@@ -5,9 +5,10 @@ enum {
 	CPU_OK,
 	CPU_SEGFAULT,
 	CPU_RESET,
-	CPU_HALT
+	CPU_HALT,
+	CPU_SIZE_ERROR
 };
 
-unsigned char cpu_status;
+extern unsigned char cpu_status;
 
 #endif

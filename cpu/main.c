@@ -1,8 +1,14 @@
+#include "include/variables/real/emulator_status_codes.h"
+#include "include/variables/real/emulator_systems_status.h"
+
+//#include "include/prototypes/real/register_management.h"
 #include "include/prototypes/cpu/interpreter/interpreter.h"
-#include "include/prototypes/real/register_management.h"
+#include "include/prototypes/real/management/immediate_management.h"
+#include "include/prototypes/real/management/register_management.h"
 
 #include "include/variables/cpu/instructions.h"
 #include "include/variables/cpu/immediates.h"
+
 #include <stdio.h>
 
 struct instruction_t test_instruction = {
@@ -19,8 +25,11 @@ void dump_register_table(void) {
 	}
 }
 
+
 int main(void) {
 	set_register_bank_addresses();
+	set_register_size_array();
+	set_immediate_size_array();
 	printf("Program start\n");
 	execute_instruction(&test_instruction);
 	dump_register_table();
